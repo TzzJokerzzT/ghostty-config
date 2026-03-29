@@ -1,0 +1,34 @@
+theme = Cyberpunk2077 
+
+font-size = 14
+background-opacity = 0.85
+background-blur-radius = 40
+
+font-family = JetBrainsMono NF
+# font-family = Press Start 2P
+window-padding-color = extend
+window-step-resize = true
+window-padding-balance = true
+
+# Resize Split
+keybind = ctrl+shift+j=resize_split:up,10
+keybind = ctrl+shift+k=resize_split:down,10
+keybind = ctrl+shift+h=resize_split:left,10
+keybind = ctrl+shift+l=resize_split:right,10
+
+# Navigation
+keybind = alt+h=goto_split:left
+keybind = alt+l=goto_split:right
+
+# Split Management
+keybind = alt+v=new_split:right
+keybind = alt+d=new_split:down
+
+# Toggle commands
+keybind = alt+left=unbind
+keybind = alt+right=unbind
+
+# Background Image
+background-image = /home/alex_buelvas/Pictures/Cyberpunk 2077.png
+background-image-fit = cover
+background-image-opacity = 0.1
