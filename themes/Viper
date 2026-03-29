@@ -1,0 +1,31 @@
+# C. Viper Street Fighter Theme
+# Based on Crimson Viper's electric abilities and business suit aesthetic
+# Electric blues, purples, and dark professional colors
+
+# Standard ANSI colors (0-7)
+palette = 0=#0a0a0f
+palette = 1=#ff2a6d
+palette = 2=#00e5ff
+palette = 3=#ffd700
+palette = 4=#1e88e5
+palette = 5=#9c27b0
+palette = 6=#00bcd4
+palette = 7=#e8eaf6
+
+# Bright colors (8-15)
+palette = 8=#2a2d47
+palette = 9=#ff4081
+palette = 10=#64ffda
+palette = 11=#ffeb3b
+palette = 12=#2196f3
+palette = 13=#e91e63
+palette = 14=#00e1ff
+palette = 15=#ffffff
+
+# Terminal colors
+foreground =#e8eaf6
+background =#0d1117
+cursor-color =#00e5ff
+# cursor-text =#0a0a0f
+selection-foreground =#ffffff
+selection-background =#1e88e5
