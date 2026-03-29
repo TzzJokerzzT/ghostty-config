@@ -1,0 +1,31 @@
+# Cyberpunk 2077 Theme
+# Neon yellow, crimson, and cyan on deep black
+# Inspired by Night City's high-contrast HUD aesthetic
+
+# Standard ANSI colors (0-7)
+palette = 0=#000000
+palette = 1=#c5003c
+palette = 2=#55ead4
+palette = 3=#f3e600
+palette = 4=#880425
+palette = 5=#ff2f66
+palette = 6=#2fffe2
+palette = 7=#d8fff8
+
+# Bright colors (8-15)
+palette = 8=#1a1a1a
+palette = 9=#ff4a7d
+palette = 10=#7ff5e4
+palette = 11=#fff15a
+palette = 12=#b30037
+palette = 13=#ff78a1
+palette = 14=#a8fff2
+palette = 15=#ffffff
+
+# Terminal colors
+foreground =#d8fff8
+background =#000000
+cursor-color =#f3e600
+# cursor-text =#000000
+selection-foreground =#000000
+selection-background =#55ead4
